@@ -1,0 +1,4 @@
+# Filer som ikke skal publiseres
+exclude:
+  - README.md
+  - notater/
